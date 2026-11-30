@@ -1,0 +1,9 @@
+venv/
+**/venv/
+.pytest_cache/
+**/__pycache__/
+*.pyc
+.git/
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup

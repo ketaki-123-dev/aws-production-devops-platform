@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: aws-devops-demo
-          image: aws-devops-demo:1.0
+          image: IMAGE_PLACEHOLDER
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
