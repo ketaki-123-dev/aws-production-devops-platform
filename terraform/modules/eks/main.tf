@@ -74,7 +74,7 @@ resource "aws_eks_cluster" "this" {
     endpoint_private_access = true
     endpoint_public_access  = true
 
-    public_access_cidrs = ["203.192.225.165/32"]
+    public_access_cidrs = ["203.192.225.140/32"]
   }
 
 
