@@ -5,6 +5,12 @@ on:
   push:
     branches:
       - main
+    paths:
+      - 'app/**'
+      - 'docker/**'
+      - 'k8s/**'
+      - 'terraform/**'
+      - '.github/workflows/**'
   workflow_dispatch:
 
 permissions:
